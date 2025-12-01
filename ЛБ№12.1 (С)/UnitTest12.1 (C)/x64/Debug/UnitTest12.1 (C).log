@@ -1,0 +1,2 @@
+﻿  program.cpp
+D:\навчання\Алгоритмізація та програмування\ЛБ№12.1 (С)\UnitTest12.1 (C)\program.cpp(12,1): error C2857: '#include' statement specified with the /Ycpch.h command-line option was not found in the source file
